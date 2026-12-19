@@ -1,0 +1,10 @@
+streamlit
+pypdf
+pymupdf
+pytesseract
+Pillow
+pandas
+openpyxl
+python-docx
+python-pptx
+beautifulsoup4

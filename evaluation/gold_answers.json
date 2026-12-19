@@ -1,0 +1,12 @@
+{
+  "question_id": 1,
+  "expected_answer": "Verified answer",
+  "required_sources": [
+    {
+      "document": "operator_manual.pdf",
+      "page": 1
+    }
+  ],
+  "answerability": "answerable",
+  "notes": "Conditions must be included"
+}
